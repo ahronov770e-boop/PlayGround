@@ -8,8 +8,13 @@
 <body>
 <div id="game">
   <header class="topbar">
-    <div class="brand"><div class="crown">✡</div><div><strong>משימת הגאולה</strong><small>כפר חב״ד</small></div></div>
-    <div class="stats"><div class="stat"><span>✨</span><b id="light">120</b><small>אור</small></div><div class="stat"><span>👥</span><b id="people">24</b><small>תושבים</small></div><div class="stat"><span>📚</span><b id="progress">0</b><small>התקדמות</small></div></div>
+    <div class="brand"><div class="crown">✡</div><div><strong>משימת הגאולה</strong><small id="edition">מהדורת י׳ שבט</small></div></div>
+    <div class="stats">
+      <div class="stat"><span>⭐</span><b id="points">120</b><small>נקודות</small></div>
+      <div class="stat"><span>📚</span><b id="knowledge">12</b><small>ידע חסידי</small></div>
+      <div class="stat"><span>✨</span><b id="light">8</b><small>מעשים טובים</small></div>
+      <div class="stat"><span>👥</span><b id="people">24</b><small>תושבים</small></div>
+    </div>
   </header>
 
   <main>
@@ -23,6 +28,10 @@
       <div id="map" class="map">
         <div class="road road-a"></div><div class="road road-b"></div>
         <div class="path"></div>
+        <div class="location loc-770">770<small>מרכז המשימות</small></div>
+        <div class="location loc-village">כפר חב״ד</div>
+        <div class="location loc-jerusalem">ירושלים</div>
+        <div class="location loc-world">🌍 ערי העולם</div>
         <button class="plot plot-1 selected" data-kind="empty" aria-label="מגרש לבניין"></button>
         <button class="plot plot-2" data-kind="empty" aria-label="מגרש לבניין"></button>
         <button class="plot plot-3" data-kind="empty" aria-label="מגרש לבניין"></button>
@@ -37,6 +46,7 @@
     <aside class="side right">
       <section class="panel build-panel"><h3>לבנות</h3><div id="buildOptions"></div></section>
       <button id="triviaBtn" class="gold-btn">❓ חידון על גאולה ומשיח</button>
+      <button id="yudShevatBtn" class="edition-btn">🕯️ אתגר י׳ שבט</button>
     </aside>
   </main>
 </div>
